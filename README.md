@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm loki 👋
 
-<!--
-**LUXHIB/LUXHIB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **cinematic science films** and the **AI / 3D tools** behind them.
 
-Here are some ideas to get you started:
+- 🎬 Long-form documentary-style videos — relativity, time, and the universe, explained visually
+- 🤖 AI video pipelines — image generation, animation, voice, and subtitles working as one system
+- 🧊 3D & motion — Three.js, Remotion, Blender, and procedural scene building
+- 🗣️ Myanmar-first storytelling — English narration with carefully timed Myanmar subtitles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+`Python` · `TypeScript` · `Three.js` · `Remotion` · `Blender` · `FFmpeg` · `ComfyUI`
+
+## Selected public work
+
+- [myanmar-subtitle-tools](https://github.com/LUXHIB/myanmar-subtitle-tools) — render Myanmar subtitle cues as transparent PNG overlays with correct text shaping
+- [srt-toolkit](https://github.com/LUXHIB/srt-toolkit) — small, dependency-free utilities for inspecting and shifting SRT subtitle timing
+
+> Most production projects live in private repositories. The public repos here are small tools extracted from that work.
