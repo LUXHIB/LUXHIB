@@ -30,6 +30,12 @@ I build **cinematic science films** and the **AI / 3D tools** behind them.
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LUXHIB&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Selected public work
 
 - [myanmar-subtitle-tools](https://github.com/LUXHIB/myanmar-subtitle-tools) — render Myanmar subtitle cues as transparent PNG overlays with correct text shaping
