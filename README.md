@@ -7,9 +7,28 @@ I build **cinematic science films** and the **AI / 3D tools** behind them.
 - 🧊 3D & motion — Three.js, Remotion, Blender, and procedural scene building
 - 🗣️ Myanmar-first storytelling — English narration with carefully timed Myanmar subtitles
 
-## What I work with
+## 🛠️ What I work with
 
-`Python` · `TypeScript` · `Three.js` · `Remotion` · `Blender` · `FFmpeg` · `ComfyUI`
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,threejs,blender,git,github,vscode,linux&theme=dark" alt="Python, TypeScript, Three.js, Blender, Git, GitHub, VS Code, Linux" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge" alt="Remotion" />
+  <img src="https://img.shields.io/badge/ComfyUI-FFC107?style=for-the-badge&logoColor=black" alt="ComfyUI" />
+</p>
+
+## 📊 GitHub stats
+
+<p>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=LUXHIB&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="loki's GitHub stats" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=LUXHIB&theme=tokyonight&hide_border=true" alt="loki's contribution streak" />
+</p>
+
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=LUXHIB&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
 
 ## Selected public work
 
