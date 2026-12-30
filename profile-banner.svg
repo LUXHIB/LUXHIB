@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="LUXHIB — cinematic science films">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="LUXHIB: cinematic science films">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05070d"/>
@@ -29,5 +29,5 @@
   <rect x="88" y="142" width="340" height="2" fill="url(#line)"/>
   <text x="88" y="188" font-family="Helvetica, Arial, sans-serif" font-size="21" letter-spacing="4" fill="#c9c2ae">CINEMATIC SCIENCE FILMS</text>
   <text x="88" y="224" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="2.5" fill="#8b93a7">AI VIDEO PIPELINES  ·  3D &amp; MOTION TOOLS</text>
-  <text x="88" y="272" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#6f778c">Relativity, time, and the universe — explained visually.</text>
+  <text x="88" y="272" font-family="Georgia, serif" font-style="italic" font-size="17" fill="#6f778c">Relativity, time, and the universe, explained visually.</text>
 </svg>
