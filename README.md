@@ -52,3 +52,9 @@ Small, dependency-free utilities for inspecting and shifting SRT timing.
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=LUXHIB&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=c9d1d9" alt="GitHub stats" />
 
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/LUXHIB/LUXHIB/main/github-contribution-grid-snake.svg" />
+</picture>
